@@ -1,0 +1,115 @@
+*{ margin: 0; padding: 0;}
+
+@font-face {
+    font-family: Readex Bold;
+    src: url(ReadexPro-Bold.ttf);
+}
+
+@font-face {
+    font-family: Readex Normal;
+    src: url(ReadexPro-Medium.ttf);
+}
+
+@font-face {
+    font-family: Readex Semi;
+    src: url(ReadexPro-SemiBold.ttf);
+}
+
+h1
+{
+    font-family: Readex Bold;
+}
+
+p, h3, a
+{
+    font-family: Readex Normal;
+}
+
+a
+{
+    font-size: small;
+}
+
+body
+{
+    background-image: url(restaurant.webp);
+    background-repeat: repeat;
+}
+
+header
+{
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    height:75px;
+}
+
+img
+{
+    object-fit: cover;
+}
+
+a
+{
+    color: black;
+    text-decoration: none;
+}
+
+div.menu
+{
+    display:flex;
+    justify-content: space-between;
+    margin-right: 80px;
+}
+
+div.logo
+{   display: flex;
+    justify-content: space-between;
+    margin-left: 80px;
+}
+
+div.logo > h1
+{
+    display:flex;
+    justify-content: space-between;
+    width:75px;
+    align-items: center;
+    margin-right: -27px;
+}
+
+div.menu > div
+{
+    display:flex;
+    justify-content: space-between;
+    width:100px;
+    align-items: center;
+}
+
+main
+{
+    display:flex;
+    justify-content: space-between;
+    padding-top: 50px;
+    margin-inline-start: 80px;
+    margin-inline-end: 80px;
+}
+
+div.text
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    width:260px;
+}
+
+div.pics
+{
+    display:flex;
+    gap: 15px;
+}
+
+div.pics > img
+{
+    width: 250px;
+    height: 400px;
+}
